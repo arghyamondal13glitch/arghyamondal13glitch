@@ -48,9 +48,12 @@ Open to connecting on **MedTech / optical instrumentation R&D, Verification & Va
 
 | Repository | Focus | Key Tools |
 |---|---|---|
-| [`lsci-simulation-workbench`](https://github.com/arghyamondal13glitch/lsci-simulation-workbench) | Hardware-free Laser Speckle Contrast Imaging simulator, linear-regression calibration demo, desktop preview UI, architecture diagram & V&V test plan | Python, NumPy, SciPy, OpenCV, Matplotlib, Tkinter, scikit-learn (linear regression), python-docx |
-| [`ee-measurements-and-control-lab`](https://github.com/arghyamondal13glitch/ee-measurements-and-control-lab) | Core EE teaching & lab utilities: RLC frequency response, control-system step response, measurement uncertainty calculator, and electric traction speed–time curve estimator | Python, NumPy, SciPy, Matplotlib, pandas |
-| [`optical-image-qa-toolkit`](https://github.com/arghyamondal13glitch/optical-image-qa-toolkit) | Synthetic camera & optical image quality verification: SNR, CNR, dynamic range clipping, slanted-edge MTF, flat-field uniformity, and automated `.docx` QA report export | Python, NumPy, SciPy, OpenCV, scikit-image, Matplotlib, python-docx |
+| [`lsci-simulation-workbench`](https://github.com/arghyamondal13glitch/lsci-simulation-workbench) | Hardware-free Laser Speckle Contrast Imaging simulator, calibration regression, desktop UI, architecture diagram & V&V test plan | Python, NumPy, SciPy, OpenCV, Matplotlib, Tkinter, scikit-learn (linear regression), python-docx |
+| [`lsci-platform-overview`](https://github.com/arghyamondal13glitch/lsci-platform-overview) | Clean high-level architectural overview of the IIT Bombay multi-process LSCI control & acquisition platform (no proprietary code) | Python, multiprocessing, MODBUS serial, PyDAQmx, OpenCV, Matplotlib |
+| [`optical-image-qa-toolkit`](https://github.com/arghyamondal13glitch/optical-image-qa-toolkit) | Synthetic camera & optical image quality verification: SNR, CNR, flat-field uniformity, slanted-edge MTF/MTF50 & automated `.docx` QA report | Python, NumPy, Matplotlib, Pillow, python-docx |
+| [`plc-modbus-telemetry-sim`](https://github.com/arghyamondal13glitch/plc-modbus-telemetry-sim) | Hardware-free PLC/MODBUS holding-register simulator, safety interlocks, Tkinter HMI dashboard, fault injection & V&V tests | Python, Tkinter, Matplotlib, pymodbus |
+| [`medtech-vv-doc-templates`](https://github.com/arghyamondal13glitch/medtech-vv-doc-templates) | Generic blank MedTech & optical instrumentation V&V documentation templates (IQ, OQ, PM SOP, RTM, NCR) + `.docx` exporter | Markdown, Python, python-docx |
+| [`ee-measurements-and-control-lab`](https://github.com/arghyamondal13glitch/ee-measurements-and-control-lab) | Core EE teaching & lab utilities: RLC frequency response, control step response, measurement uncertainty & electric traction curves | Python, NumPy, Matplotlib |
 
 ---
 
